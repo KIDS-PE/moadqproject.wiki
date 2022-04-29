@@ -1,12 +1,6 @@
-= Welcome to the moadqproject wiki!=
+# Welcome to the moadqproject wiki! #
 
 Korea Institute of Drug Safety & risk management <br />
-<br />
-[[Introduction to moadqproject]]<br />
-[[How to install]]<br />
-[[How to run]]<br />
-<br />
-<br />
 
 Visit our website!<br />
 * KIDS [https://www.drugsafe.or.kr]<br />
