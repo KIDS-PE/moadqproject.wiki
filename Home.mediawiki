@@ -2,6 +2,12 @@
 
 Korea Institute of Drug Safety & risk management <br />
 <br />
-[[Introduction to moadqproject]]
-[[How to install]]
-[[How to run]]
+[[Introduction to moadqproject]]<br />
+[[How to install]]<br />
+[[How to run]]<br />
+<br />
+<br />
+
+Visit our website!<br />
+* KIDS [https://www.drugsafe.or.kr]<br />
+* MOA-Net [https://moa.drugsafe.or.kr]<br />
