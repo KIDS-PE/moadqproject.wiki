@@ -3,3 +3,5 @@
 Korea Institute of Drug Safety & risk management <br />
 <br />
 [[Introduction to moadqproject]]
+[[How to install]]
+[[How to run]]
